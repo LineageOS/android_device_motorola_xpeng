@@ -42,7 +42,6 @@ qt1010.ko
 tda18250.ko
 e4000.ko
 it913x.ko
-hid-aksys.ko
 wsa883x_dlkm.ko
 pinctrl_wcd_dlkm.ko
 fc0012.ko
